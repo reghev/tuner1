@@ -157,6 +157,71 @@ I just had a concert and the other 2 bassists are horrible its actually so annoy
 
 I also have 2 maybe 3 exams and im really tired but i wanna get the footprints done
 
+**Time spent: 1 hour, Total: 11 hours and 15 minutes**
+
+
+
+
+
+**13/12/26 - whats up reviewer**
+
+I'm finally done with exams thank god I just need to finish this before I leave for india and I can work on the PCB editing on my flight, bro exams were the worst thank god they're over
+
+I have 3 footprints done im gonna get the rest done today
+
+Okay so i have them done I just need to get my oled thing situated and then ill be fine but besides that all the footprints were in kicad so im fine
+
+Okay so im deciding whether or not I wanna have my microcontroller and stuff on the back because my battery is gonna be there so we gotta see
+
+Okes so that's an hour done i can do the PCB editting on the plane tommorow, catch you later reviewer
+
+**Time spent: 1 hour, Total: 12 hours and 15 minutes**
+
+
+
+
+**17/12/26 to 18/12/26 - FINALLY BACK**
+
+Whats up reviewer due to not doing hours beacause of travel im finally back, we need to finish the edge cuts along with the shape of the board, I feel like overall I have a decent amount of work done
+
+Okay so right now im deciding the layout of the buttons for the pcb, Im going with an 100 wide by 80 tall board, screen in the middle and my switches on the bottom so I can adjust while seeing them opposed to them being behind the screen which I was thinking so I adjust it with one hand easier.
+
+*8 hours later* 
+
+so i kinda took a really big nap so i still only have an hour and 30 done so I need to finish the schematic, currently i have all my resistors along with my switches on the front and the oled has a gap so ill put it on top of them, the back has everything else
+
+Okay so I have all of the front done everything wired 
+
+**Time spent: 3 horas y 15 minutos, Total: 15 hours and 30 minutes**
+
+**24/12/26 - gotta get this done**
+
+okay so we got 2nd place at mihitown without vibe coding like first place did so thats a win, so far im gonna wire the front side 
+
+okay so the board looks like a mess so Im gonna put that off for later but so far the only thing that's left to be wired on the back and the front is the AMS117
+
+**Time spent: 1 hour, Total: 16 hours and 30 minutes**
+
+
+
+
+**25/12/26 - redoing the routing**
+
+okay so my sister looked at my pcb and realized everything is kinda messed up so im gonna redo all the routing and move all the circuits close together
+
+im putting a ground base even though i didnt want to, im also keeping the circuits way closer together even though the silkscreen overlaps which i dont like 
+
+so overall today i did the AMS1117 circuit 
+
+**Time spent: 1 hour and half, Total: 18 hours**
+
+
+
+
+
+
+
+
 
 
 
